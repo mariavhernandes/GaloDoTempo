@@ -23,8 +23,9 @@ The visual theme and concept of the application were inspired by the classic Por
 - **CSS3**
 - **JavaScript**
 - **PHP**
-- **DHT11 Sensor & Microcontroller**
+- **DHT11 Sensor & ESP32**
 - **ThingSpeak API**
+- C/C++ (Arduino)
 
 ## 📸 Screenshots
 <p align="center">
