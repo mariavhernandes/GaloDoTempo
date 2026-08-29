@@ -24,7 +24,7 @@ O visual e a proposta da aplicação foram inspirados no clássico **Galo do Tem
 - **PHP**
 - **Sensor DHT11 & ESP32**
 - **ThingSpeak API**
-- C/C++ (Arduino)
+- **C/C++ (Arduino)**
 
 ## 📸 Capturas de Tela
 <p align="center">
